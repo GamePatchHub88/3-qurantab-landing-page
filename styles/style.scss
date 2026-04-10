@@ -192,7 +192,7 @@ a {
   width: 100%;
   margin-top: calc(var(--default-padding) * 2);
   justify-content: space-between;
-  @media (max-width: 600px) {
+  @media (max-width: 600px){
     flex-wrap: wrap;
   }
 }
